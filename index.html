@@ -1,0 +1,1161 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51每日吃瓜必吃大瓜_娱乐爆料与热榜速递_综艺影视讨论社区</title>
+<meta name="description" content="51每日吃瓜必吃大瓜是每日聚合娱乐爆料、影视综艺热榜与社区讨论的资讯站。提供今日热瓜速递、影视综艺条目卡片、分类筛选入口、深度解析、FAQ与用户评论，适合关注娱乐动态和吃瓜讨论的网友浏览。">
+<meta name="keywords" content="娱乐爆料,影视综艺热榜,今日热瓜,社区讨论,吃瓜速递">
+<style>
+:root{
+  --brand:#d9315b;
+  --brand-dark:#a91f45;
+  --brand-soft:#ffe8ef;
+  --accent:#ff8a3d;
+  --ink:#1f1b1f;
+  --ink-2:#4a4149;
+  --ink-3:#7d7280;
+  --bg:#fdf7f9;
+  --panel:#ffffff;
+  --line:#f0dfe6;
+  --line-2:#e6d3db;
+  --shadow:0 10px 30px rgba(120,40,70,.10);
+  --shadow-sm:0 4px 14px rgba(120,40,70,.07);
+  --radius:16px;
+  --radius-sm:10px;
+  --announce-h:38px;
+  --header-h:64px;
+  --maxw:1360px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:
+    radial-gradient(1100px 420px at 12% -10%, #ffe9f1 0%, transparent 60%),
+    radial-gradient(900px 380px at 96% 0%, #fff1e4 0%, transparent 55%),
+    var(--bg);
+  line-height:1.7;
+  font-size:15px;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul,ol{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4,p{margin:0}
+button{font-family:inherit}
+:focus-visible{outline:3px solid #7a5cff;outline-offset:2px;border-radius:6px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+/* ---------- 吸顶公告条 ---------- */
+.announce{
+  position:sticky;top:0;z-index:60;
+  height:var(--announce-h);
+  display:flex;align-items:center;
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand) 45%,var(--accent));
+  color:#fff;font-size:13.5px;letter-spacing:.2px;
+}
+.announce .wrap{display:flex;align-items:center;gap:12px;width:100%;overflow:hidden}
+.announce .tag{
+  flex:0 0 auto;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);
+  padding:1px 9px;border-radius:999px;font-size:12px;font-weight:700;
+}
+.announce .marquee{overflow:hidden;white-space:nowrap;flex:1 1 auto;mask-image:linear-gradient(90deg,transparent,#000 22px,#000 calc(100% - 22px),transparent)}
+.announce .marquee span{display:inline-block;padding-left:100%;animation:scroll 26s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.announce .marquee span{animation:none;padding-left:0;white-space:normal}}
+.announce a{text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- 页头 ---------- */
+.site-head{
+  position:sticky;top:var(--announce-h);z-index:55;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:22px;height:var(--header-h)}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand-mark{width:38px;height:38px;flex:0 0 auto}
+.brand-text{font-size:19px;font-weight:800;letter-spacing:.3px;line-height:1.1;color:var(--brand-dark)}
+.brand-text small{display:block;font-size:10.5px;font-weight:600;color:var(--ink-3);letter-spacing:1.4px}
+.main-nav{display:flex;align-items:center;gap:4px;margin-left:6px;flex-wrap:wrap}
+.main-nav a{
+  padding:8px 12px;border-radius:999px;font-size:14px;font-weight:600;color:var(--ink-2);
+  transition:background .18s,color .18s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{
+  display:flex;align-items:center;gap:6px;border:1px solid var(--line-2);
+  background:#fff;border-radius:999px;padding:5px 6px 5px 12px;min-width:210px;
+}
+.search input{
+  border:0;background:transparent;font-size:13.5px;width:100%;color:var(--ink);
+  padding:4px 0;font-family:inherit;
+}
+.search input:focus{outline:none}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:6px 14px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;
+}
+.search button:hover{background:var(--brand-dark)}
+.search-status{font-size:12.5px;color:var(--brand-dark);font-weight:600;align-self:center}
+.btn-ghost{
+  border:1px solid var(--line-2);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:700;cursor:pointer;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+@media (max-width:1024px){
+  .head-inner{height:auto;flex-wrap:wrap;padding:10px 0;gap:10px}
+  .main-nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}
+  .head-tools{margin-left:auto}
+}
+@media (max-width:740px){
+  .search{min-width:0;flex:1 1 auto}
+  .head-tools{width:100%;order:2}
+}
+
+/* ---------- 锚点偏移 ---------- */
+:target{scroll-margin-top:calc(var(--announce-h) + var(--header-h) + 14px)}
+section[id],article[id],div[id]{scroll-margin-top:calc(var(--announce-h) + var(--header-h) + 14px)}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(700px 300px at 88% 10%, rgba(255,138,61,.20), transparent 65%),
+    linear-gradient(135deg,#fff6f9 0%,#fffaf3 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero .wrap{
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:38px;align-items:center;padding-top:44px;padding-bottom:44px;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;border:1px solid var(--line-2);border-radius:999px;
+  padding:5px 14px;font-size:12.5px;font-weight:700;color:var(--brand-dark);
+  box-shadow:var(--shadow-sm);
+}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(255,138,61,.18)}
+.hero h1{
+  font-size:clamp(30px,4.4vw,50px);line-height:1.14;letter-spacing:-.5px;
+  margin:16px 0 14px;font-weight:900;color:var(--ink);
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p.lead{font-size:15.5px;color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));
+  color:#fff;border-radius:999px;padding:12px 24px;font-weight:800;font-size:14.5px;
+  box-shadow:0 10px 22px rgba(217,49,91,.28);border:0;cursor:pointer;
+}
+.btn-primary:hover{filter:brightness(1.06)}
+.btn-line{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1.5px solid var(--brand);color:var(--brand-dark);background:#fff;
+  border-radius:999px;padding:11px 22px;font-weight:800;font-size:14.5px;
+}
+.btn-line:hover{background:var(--brand-soft)}
+.hero-stats{display:flex;gap:26px;margin-top:26px;flex-wrap:wrap}
+.hero-stats div{font-size:12.5px;color:var(--ink-3);font-weight:600}
+.hero-stats b{display:block;font-size:22px;color:var(--brand-dark);line-height:1.2}
+.hero-visual{position:relative;min-height:320px}
+.hero-visual svg{width:100%;height:auto;display:block}
+.hero-badge{
+  position:absolute;background:#fff;border:1px solid var(--line-2);
+  border-radius:14px;padding:9px 13px;font-size:12px;font-weight:700;color:var(--ink-2);
+  box-shadow:var(--shadow);line-height:1.4;
+}
+.hero-badge b{display:block;color:var(--brand-dark);font-size:13.5px}
+.hb1{top:6%;left:-4%}
+.hb2{bottom:10%;right:-2%}
+.hb3{bottom:38%;left:2%;background:var(--brand);color:#fff;border-color:transparent}
+.hb3 b{color:#fff}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:26px;padding-top:30px;padding-bottom:34px}
+  .hero-visual{max-width:520px;min-height:0}
+  .hb1,.hb2,.hb3{position:static;display:inline-block;margin:6px 6px 0 0}
+}
+
+/* ---------- 三栏布局 ---------- */
+.layout{
+  display:grid;
+  grid-template-columns:178px minmax(0,1fr) 248px;
+  gap:26px;align-items:start;
+  padding:30px 0 10px;
+}
+@media (max-width:1100px){
+  .layout{grid-template-columns:180px minmax(0,1fr);}
+  .col-right{grid-column:1 / -1;}
+}
+@media (max-width:820px){
+  .layout{grid-template-columns:1fr;gap:20px}
+  .col-left,.col-right{grid-column:auto}
+}
+
+/* 左频道栏 */
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);
+}
+.panel-pad{padding:16px}
+.col-left .panel{position:sticky;top:calc(var(--announce-h) + var(--header-h) + 14px)}
+@media (max-width:820px){
+  .col-left .panel{position:static}
+  .channel-list{display:flex;flex-wrap:wrap;gap:6px}
+}
+.panel-title{
+  font-size:12px;font-weight:800;letter-spacing:2px;color:var(--ink-3);
+  text-transform:uppercase;margin-bottom:10px;
+}
+.channel-list li a{
+  display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:9px;
+  font-size:13.5px;font-weight:600;color:var(--ink-2);
+}
+.channel-list li a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.channel-list .num{font-size:11px;color:var(--ink-3);font-variant-numeric:tabular-nums;min-width:16px}
+.channel-list li a:hover .num{color:var(--brand)}
+
+/* 主栏 */
+.section{margin-bottom:34px}
+.section-head{display:flex;align-items:flex-end;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.section-head h2{
+  font-size:20px;font-weight:900;letter-spacing:-.2px;position:relative;padding-left:13px;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:4px;bottom:4px;width:5px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.section-head .more{margin-left:auto;font-size:13px;font-weight:700;color:var(--brand-dark)}
+.section-head .more:hover{text-decoration:underline}
+.section-sub{font-size:13px;color:var(--ink-3);margin:-6px 0 14px;padding-left:13px}
+@media (max-width:740px){
+  .section-head h2{font-size:18px}
+  .section-head .more{width:100%;margin-left:13px;text-align:left}
+}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;box-shadow:var(--shadow-sm);
+}
+.overview p{color:var(--ink-2);font-size:14.5px;margin-bottom:12px}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--brand-dark)}
+.overview .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{
+  font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);border:1px solid #ffd3e0;
+}
+.chip.alt{background:#fff4e8;color:#b25a12;border-color:#ffdcc0}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--line-2)}
+.card .thumb{position:relative;aspect-ratio:4/3;background:#f6e9ee}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .badge{
+  position:absolute;left:9px;top:9px;background:rgba(31,27,31,.82);color:#fff;
+  font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card h3{font-size:15px;font-weight:800;line-height:1.35}
+.card .desc{font-size:13px;color:var(--ink-2);line-height:1.6;flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px}
+.tag{
+  font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:6px;
+  background:#f5f1f3;color:var(--ink-2);
+}
+.tag.hot{background:#ffe8ef;color:var(--brand-dark)}
+.card .meta{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:11.5px;color:var(--ink-3);font-weight:600;border-top:1px dashed var(--line);
+  padding-top:8px;margin-top:2px;
+}
+.card .meta .score{color:var(--accent);font-weight:800}
+
+/* 最新更新列表 */
+.update-list{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+.update-item{
+  display:flex;gap:12px;padding:13px 16px;border-bottom:1px solid var(--line);
+  align-items:flex-start;transition:background .16s;
+}
+.update-item:last-child{border-bottom:0}
+.update-item:hover{background:#fffafc}
+.update-time{
+  flex:0 0 auto;font-size:11.5px;font-weight:800;color:var(--brand-dark);
+  background:var(--brand-soft);border-radius:7px;padding:3px 8px;margin-top:2px;
+  font-variant-numeric:tabular-nums;
+}
+.update-item h4{font-size:14px;font-weight:800;margin-bottom:2px}
+.update-item p{font-size:13px;color:var(--ink-3);line-height:1.55}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.cat-btn{
+  background:var(--panel);border:1px solid var(--line-2);border-radius:12px;
+  padding:12px 14px;text-align:left;cursor:pointer;font-weight:800;font-size:14px;
+  color:var(--ink);transition:all .16s;display:flex;flex-direction:column;gap:3px;
+}
+.cat-btn small{font-size:11.5px;font-weight:600;color:var(--ink-3)}
+.cat-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.cat-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.cat-btn[aria-pressed="true"] small{color:rgba(255,255,255,.8)}
+.filter-status{font-size:13px;color:var(--ink-3);font-weight:600;margin:12px 0 0}
+.filter-status b{color:var(--brand-dark)}
+.empty{
+  display:none;padding:22px;border:1px dashed var(--line-2);border-radius:12px;
+  text-align:center;color:var(--ink-3);font-size:14px;margin-top:14px;background:#fff;
+}
+.empty.show{display:block}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;box-shadow:var(--shadow-sm);
+}
+.article h3{font-size:16.5px;font-weight:900;margin:20px 0 8px;color:var(--ink)}
+.article h3:first-child{margin-top:0}
+.article p{font-size:14.5px;color:var(--ink-2);margin-bottom:10px}
+.article ul{margin:8px 0 14px;padding-left:0;display:grid;gap:8px}
+.article ul li{
+  position:relative;padding-left:20px;font-size:14px;color:var(--ink-2);
+}
+.article ul li::before{
+  content:"";position:absolute;left:4px;top:9px;width:7px;height:7px;border-radius:2px;
+  background:var(--accent);transform:rotate(45deg);
+}
+.article .callout{
+  border-left:4px solid var(--brand);background:var(--brand-soft);
+  padding:12px 16px;border-radius:0 10px 10px 0;font-size:14px;color:var(--brand-dark);font-weight:600;
+  margin:14px 0;
+}
+
+/* 体验路径 编号步骤 */
+.steps{counter-reset:step;display:grid;gap:12px}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:15px 18px 15px 58px;position:relative;box-shadow:var(--shadow-sm);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;left:16px;top:15px;font-size:19px;font-weight:900;color:var(--brand);
+  font-variant-numeric:tabular-nums;
+}
+.step h4{font-size:14.5px;font-weight:800;margin-bottom:3px}
+.step p{font-size:13.5px;color:var(--ink-2);line-height:1.62}
+
+/* FAQ */
+.faq{display:grid;gap:9px}
+details{
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  box-shadow:var(--shadow-sm);overflow:hidden;
+}
+summary{
+  cursor:pointer;padding:13px 16px;font-weight:800;font-size:14.5px;list-style:none;
+  display:flex;align-items:center;gap:10px;color:var(--ink);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";margin-left:auto;font-size:19px;font-weight:800;color:var(--brand);
+  line-height:1;transition:transform .18s;
+}
+details[open] summary::after{content:"–"}
+details[open] summary{background:var(--brand-soft);color:var(--brand-dark)}
+details .ans{padding:12px 16px 15px;font-size:13.8px;color:var(--ink-2);line-height:1.72;border-top:1px solid var(--line)}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:12px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:14px;
+  padding:13px 15px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:6px;
+}
+.comment .who{display:flex;align-items:center;gap:8px}
+.avatar{
+  width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+  font-size:12.5px;font-weight:800;color:#fff;flex:0 0 auto;
+}
+.comment .nick{font-size:13.5px;font-weight:800}
+.comment .nick small{display:block;font-size:11px;color:var(--ink-3);font-weight:600}
+.comment p{font-size:13.3px;color:var(--ink-2);line-height:1.62}
+.comment .on{font-size:11.5px;color:var(--brand-dark);font-weight:700}
+
+/* 相关资讯 */
+.news-list{display:grid;gap:10px}
+.news{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:14px;
+  padding:10px;box-shadow:var(--shadow-sm);align-items:center;
+}
+.news img{width:132px;height:88px;object-fit:cover;border-radius:9px}
+.news h4{font-size:14.5px;font-weight:800;margin-bottom:3px}
+.news .date{font-size:11.5px;font-weight:700;color:var(--brand-dark);margin-bottom:3px}
+.news p{font-size:13px;color:var(--ink-3);line-height:1.55}
+@media (max-width:520px){
+  .news{grid-template-columns:1fr}
+  .news img{width:100%;height:150px}
+}
+
+/* 相关推荐 标签索引 */
+.reco-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:9px}
+.reco{
+  display:flex;align-items:center;gap:9px;background:var(--panel);
+  border:1px solid var(--line-2);border-radius:11px;padding:10px 13px;
+  font-size:13.5px;font-weight:700;color:var(--ink-2);transition:all .16s;
+}
+.reco:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.reco .arrow{margin-left:auto;color:var(--brand);font-weight:900}
+
+/* 榜单 */
+.rank{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+.rank-item{display:flex;align-items:center;gap:12px;padding:11px 16px;border-bottom:1px solid var(--line)}
+.rank-item:last-child{border-bottom:0}
+.rank-no{
+  flex:0 0 auto;width:24px;height:24px;border-radius:7px;display:grid;place-items:center;
+  font-size:12.5px;font-weight:900;background:#f3eef0;color:var(--ink-3);
+  font-variant-numeric:tabular-nums;
+}
+.rank-item:nth-child(1) .rank-no{background:linear-gradient(135deg,#ff4d6d,#d9315b);color:#fff}
+.rank-item:nth-child(2) .rank-no{background:linear-gradient(135deg,#ff9a5a,#ff7a2f);color:#fff}
+.rank-item:nth-child(3) .rank-no{background:linear-gradient(135deg,#ffc44d,#ffab1f);color:#fff}
+.rank-item .rk-name{font-size:14px;font-weight:800;flex:1 1 auto;min-width:0}
+.rank-item .rk-name small{display:block;font-size:11.5px;color:var(--ink-3);font-weight:600}
+.rank-item .heat{font-size:12px;font-weight:800;color:var(--brand-dark);font-variant-numeric:tabular-nums}
+
+/* 右栏 */
+.col-right .panel{margin-bottom:16px}
+.hot-list li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.hot-list li:last-child{border-bottom:0}
+.hot-list a{display:flex;gap:8px;align-items:baseline;font-weight:700;color:var(--ink-2)}
+.hot-list a:hover{color:var(--brand-dark)}
+.hot-list .idx{color:var(--brand);font-weight:900;font-size:12px;min-width:16px;font-variant-numeric:tabular-nums}
+.hot-list .sub{display:block;font-size:11.5px;color:var(--ink-3);font-weight:600;margin-top:1px}
+.mini-note{font-size:12px;color:var(--ink-3);line-height:1.6}
+.mini-note b{color:var(--brand-dark)}
+
+/* 页尾 */
+.site-foot{
+  margin-top:40px;background:#241b20;color:#d9ccd3;
+  border-top:4px solid var(--brand);
+}
+.foot-inner{padding:38px 0 26px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.site-foot h4{color:#fff;font-size:13.5px;font-weight:800;letter-spacing:1px;margin-bottom:12px}
+.site-foot .f-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.site-foot .f-brand span{font-size:17px;font-weight:900;color:#fff}
+.site-foot p{font-size:12.8px;line-height:1.72;color:#b8a8b0}
+.site-foot ul{display:grid;gap:7px}
+.site-foot ul a{font-size:12.8px;color:#c9b9c1}
+.site-foot ul a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding:14px 0 20px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:12px;color:#9d8d95;
+}
+@media (max-width:820px){
+  .foot-inner{grid-template-columns:1fr 1fr;gap:22px}
+}
+@media (max-width:480px){
+  .foot-inner{grid-template-columns:1fr}
+}
+
+/* 通用小工具 */
+.visually-hidden{
+  position:absolute!important;width:1px;height:1px;overflow:hidden;
+  clip:rect(0 0 0 0);white-space:nowrap;
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ========== 吸顶公告条 ========== -->
+<div class="announce" role="region" aria-label="站内公告">
+  <div class="wrap">
+    <span class="tag">今日速递</span>
+    <div class="marquee">
+      <span>12 月 3 日新增 12 条热瓜档案 · 综艺《夜谈会》第 6 期今晚 20:00 上线 · 影视剧《雾港来信》大结局讨论量破 40 万 · 社区本周新增 5 个瓜圈话题 · <a href="#latest">查看全部更新</a></span>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 页头 ========== -->
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="#top" aria-label="51每日吃瓜必吃大瓜 首页">
+      <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="品牌图形标志：瓜瓣与气泡">
+        <defs>
+          <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ff7a9c"/><stop offset="1" stop-color="#d9315b"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="44" height="44" rx="13" fill="url(#bg1)"/>
+        <path d="M24 11c8 0 14 5 14 13S32 37 24 37 10 32 10 24s6-13 14-13z" fill="#fff" opacity=".92"/>
+        <path d="M24 11c8 0 14 5 14 13H24V11z" fill="#ffd7e2"/>
+        <circle cx="19" cy="21" r="2.1" fill="#a91f45"/>
+        <circle cx="29" cy="21" r="2.1" fill="#a91f45"/>
+        <circle cx="24" cy="27.5" r="2.1" fill="#a91f45"/>
+        <circle cx="35" cy="14" r="3" fill="#ff8a3d"/>
+      </svg>
+      <span class="brand-text">51每日吃瓜必吃大瓜<small>DAILY GUA</small></span>
+    </a>
+
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#overview">领域速览</a>
+      <a href="#picks">精选热瓜</a>
+      <a href="#latest">最新更新</a>
+      <a href="#category">分类</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">吃瓜路径</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">社区评论</a>
+    </nav>
+
+    <div class="head-tools">
+      <form class="search" id="searchForm" role="search" aria-label="站内内容搜索">
+        <label class="visually-hidden" for="searchInput">搜索条目名称或类型</label>
+        <input id="searchInput" type="search" placeholder="搜条目 / 类型 / 明星" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+      <span class="search-status" id="searchStatus" aria-live="polite"></span>
+      <a class="btn-ghost" href="#latest">今日更新</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- ========== 首屏 ========== -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="hero-kicker"><span class="dot"></span>12 月 3 日 · 今日热瓜已就位</span>
+        <h1 id="heroTitle">51每日吃瓜必吃大瓜</h1>
+        <p class="lead">聚合娱乐爆料、影视综艺热榜与社区讨论的每日吃瓜站。从综艺名场面到剧组路透，从热搜争议到冷门好剧，每一条都带具体条目名、看点摘要与讨论热度，方便你快速判断今天该追哪一口瓜。</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#picks">看今日精选热瓜
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn-line" href="#category">按分类找瓜</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b>今日新增条目</div>
+          <div><b>40.6万</b>社区讨论量</div>
+          <div><b>8</b>可筛选分类</div>
+          <div><b>6</b>深度解析小节</div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 440 360" role="img" aria-label="吃瓜主题装饰构图">
+          <defs>
+            <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffe1ea"/><stop offset="1" stop-color="#ffd0b8"/>
+            </linearGradient>
+            <linearGradient id="hg2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#d9315b"/><stop offset="1" stop-color="#a91f45"/>
+            </linearGradient>
+          </defs>
+          <rect x="24" y="26" width="392" height="308" rx="26" fill="url(#hg1)"/>
+          <circle cx="330" cy="86" r="46" fill="#fff" opacity=".55"/>
+          <circle cx="86" cy="272" r="34" fill="#fff" opacity=".45"/>
+          <g>
+            <rect x="58" y="70" width="196" height="120" rx="16" fill="#fff" opacity=".96"/>
+            <rect x="74" y="88" width="108" height="12" rx="6" fill="#d9315b" opacity=".78"/>
+            <rect x="74" y="110" width="158" height="8" rx="4" fill="#e6cdd6"/>
+            <rect x="74" y="126" width="132" height="8" rx="4" fill="#e6cdd6"/>
+            <rect x="74" y="148" width="64" height="20" rx="10" fill="#ffe8ef"/>
+            <rect x="146" y="148" width="52" height="20" rx="10" fill="#fff1e4"/>
+          </g>
+          <g>
+            <rect x="228" y="164" width="164" height="112" rx="16" fill="#fff" opacity=".96"/>
+            <rect x="244" y="182" width="86" height="12" rx="6" fill="#ff8a3d" opacity=".85"/>
+            <rect x="244" y="204" width="128" height="8" rx="4" fill="#ecd9e0"/>
+            <rect x="244" y="220" width="104" height="8" rx="4" fill="#ecd9e0"/>
+            <circle cx="262" cy="252" r="10" fill="#ffe8ef"/>
+            <circle cx="288" cy="252" r="10" fill="#fff1e4"/>
+            <circle cx="314" cy="252" r="10" fill="#ffe8ef"/>
+          </g>
+          <path d="M96 216c26-16 52-16 78 0" stroke="url(#hg2)" stroke-width="7" stroke-linecap="round" fill="none"/>
+          <circle cx="356" cy="292" r="26" fill="url(#hg2)"/>
+          <path d="M348 292l6 6 12-13" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+        <div class="hero-badge hb1"><b>今日热瓜 12 条</b>综艺 · 影视 · 社区</div>
+        <div class="hero-badge hb2"><b>《雾港来信》大结局</b>讨论量 40.6 万</div>
+        <div class="hero-badge hb3"><b>夜谈会 第 6 期</b>今晚 20:00 上线</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 三栏布局 ========== -->
+  <div class="wrap layout">
+
+    <!-- 左栏：频道索引 -->
+    <aside class="col-left" aria-label="频道索引">
+      <div class="panel panel-pad">
+        <p class="panel-title">吃瓜频道</p>
+        <ul class="channel-list">
+          <li><a href="#picks"><span class="num">01</span>今日精选</a></li>
+          <li><a href="#latest"><span class="num">02</span>最新更新</a></li>
+          <li><a href="#category"><span class="num">03</span>分类筛选</a></li>
+          <li><a href="#deep"><span class="num">04</span>深度解析</a></li>
+          <li><a href="#guide"><span class="num">05</span>吃瓜路径</a></li>
+          <li><a href="#faq"><span class="num">06</span>常见问答</a></li>
+          <li><a href="#comments"><span class="num">07</span>社区评论</a></li>
+          <li><a href="#news"><span class="num">08</span>相关资讯</a></li>
+          <li><a href="#rank"><span class="num">09</span>热瓜榜单</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 中栏：主内容 -->
+    <div class="col-main">
+
+      <!-- 1. 领域概览 -->
+      <section class="section" id="overview" aria-labelledby="overviewTitle">
+        <div class="section-head">
+          <h2 id="overviewTitle">娱乐爆料与影视综艺速览</h2>
+        </div>
+        <div class="overview">
+          <p><strong>娱乐爆料</strong>大致可分为四条主线：影视剧动态、综艺名场面、明星与剧组路透、以及社区自发讨论的话题。影视剧这边关注的是定档、预告、收视与结局口碑；综艺这边更看重片段感、嘉宾化学反应和即时热梗；路透类内容往往靠现场图和行程信息发酵；社区讨论则常常围绕一个具体争议点持续升温。</p>
+          <p>当前值得留意的具体内容有：悬疑剧《雾港来信》迎来大结局，讨论集中在结局是否收得住；慢综艺《夜谈会》第 6 期今晚 20:00 上线，本期嘉宾是两位跨界演员；选秀回流综艺《舞台之外》公布第二轮竞演歌单；古装剧《长街雪》放出首支预告，服化道评价两极。这些条目构成了今天<strong>51每日吃瓜必吃大瓜</strong>的主要内容盘。</p>
+          <p>如果你更在意“值不值得花时间”，可以先看条目卡片中的看点摘要与热度值，再决定是追正片、看片段合集，还是只读讨论帖。吃瓜的乐趣在于判断，而不在于把每条都看完。</p>
+          <div class="chips">
+            <span class="chip">悬疑剧结局讨论</span>
+            <span class="chip">综艺名场面</span>
+            <span class="chip alt">剧组路透</span>
+            <span class="chip">选秀竞演歌单</span>
+            <span class="chip alt">古装剧预告</span>
+            <span class="chip">社区话题</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. 精选内容推荐 -->
+      <section class="section" id="picks" aria-labelledby="picksTitle">
+        <div class="section-head">
+          <h2 id="picksTitle">今日精选热瓜</h2>
+          <a class="more" href="#latest">查看更新流 →</a>
+        </div>
+        <p class="section-sub">每条都标注具体条目、类型与看点，方便快速判断要不要追。</p>
+        <div class="card-grid" id="pickGrid">
+
+          <article class="card" data-cat="影视" data-title="雾港来信 大结局">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/wugang-laixin01/400/300" width="400" height="300" loading="lazy" alt="悬疑剧《雾港来信》大结局剧照">
+              <span class="badge">影视 · 悬疑</span>
+            </div>
+            <div class="body">
+              <h3>《雾港来信》大结局</h3>
+              <p class="desc">一封迟到十二年的信牵出港口旧案，大结局把三条时间线收束到灯塔一场对峙。争议点在于真凶动机是否给足铺垫。</p>
+              <div class="tag-row"><span class="tag hot">结局讨论</span><span class="tag">悬疑剧</span><span class="tag">灯塔对峙</span></div>
+              <div class="meta"><span>讨论 40.6 万</span><span class="score">8.4 分</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="综艺" data-title="夜谈会 第6期">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yetanhui-06/400/300" width="400" height="300" loading="lazy" alt="慢综艺《夜谈会》第6期录制现场">
+              <span class="badge">综艺 · 慢综</span>
+            </div>
+            <div class="body">
+              <h3>《夜谈会》第 6 期</h3>
+              <p class="desc">本期两位跨界演员聊“被角色困住”的经历，中段有一段即兴情景演绎，被剪成短视频后先在社区发酵。</p>
+              <div class="tag-row"><span class="tag hot">今晚 20:00</span><span class="tag">慢综艺</span><span class="tag">即兴演绎</span></div>
+              <div class="meta"><span>预约 6.2 万</span><span class="score">9.1 分</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="影视" data-title="长街雪 预告">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/changjiexue-pv/400/300" width="400" height="300" loading="lazy" alt="古装剧《长街雪》首支预告画面">
+              <span class="badge">影视 · 古装</span>
+            </div>
+            <div class="body">
+              <h3>《长街雪》首支预告</h3>
+              <p class="desc">雪夜长街的实景拍摄质感获赞，但主角配音与口型对不上成为主要槽点，服化道评价明显两极。</p>
+              <div class="tag-row"><span class="tag hot">预告解析</span><span class="tag">古装</span><span class="tag">服化道</span></div>
+              <div class="meta"><span>播放 328 万</span><span class="score">7.6 分</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="综艺" data-title="舞台之外 二公歌单">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/wutai-zhiwai02/400/300" width="400" height="300" loading="lazy" alt="选秀综艺《舞台之外》第二轮竞演舞台">
+              <span class="badge">综艺 · 竞演</span>
+            </div>
+            <div class="body">
+              <h3>《舞台之外》二公歌单</h3>
+              <p class="desc">八首竞演曲目公布，其中两首是重新编曲的经典老歌，选曲难度差异被观众认为会直接影响分组结果。</p>
+              <div class="tag-row"><span class="tag hot">歌单公布</span><span class="tag">竞演</span><span class="tag">重新编曲</span></div>
+              <div class="meta"><span>讨论 18.3 万</span><span class="score">8.0 分</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="路透" data-title="剧组路透 长街雪">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/lutu-changjie/400/300" width="400" height="300" loading="lazy" alt="《长街雪》剧组外景路透照">
+              <span class="badge">路透 · 剧组</span>
+            </div>
+            <div class="body">
+              <h3>《长街雪》外景路透</h3>
+              <p class="desc">一组雪夜外景路透流出，画面里出现了预告中未出现的角色，引发书粉对原著支线是否保留的猜测。</p>
+              <div class="tag-row"><span class="tag hot">现场图</span><span class="tag">外景</span><span class="tag">原著支线</span></div>
+              <div class="meta"><span>转发 2.1 万</span><span class="score">热度 A</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="影视" data-title="雾港来信 第8集">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/wugang-ep08/400/300" width="400" height="300" loading="lazy" alt="《雾港来信》第8集港口对峙剧照">
+              <span class="badge">影视 · 单集</span>
+            </div>
+            <div class="body">
+              <h3>《雾港来信》第 8 集</h3>
+              <p class="desc">第 8 集把线索从码头引向旧档案室，一镜到底的走廊戏被反复讨论，情绪推进比前几集更紧。</p>
+              <div class="tag-row"><span class="tag hot">高能单集</span><span class="tag">一镜到底</span><span class="tag">悬疑</span></div>
+              <div class="meta"><span>弹幕 9.4 万</span><span class="score">8.7 分</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="明星" data-title="访谈 角色困境">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/fangtan-jiaose/400/300" width="400" height="300" loading="lazy" alt="演员谈“被角色困住”的访谈现场">
+              <span class="badge">明星 · 访谈</span>
+            </div>
+            <div class="body">
+              <h3>演员访谈：被角色困住</h3>
+              <p class="desc">两位演员聊到因同一类角色被定型后的焦虑，也谈到接戏时如何用配角试水转型，内容偏真诚不空泛。</p>
+              <div class="tag-row"><span class="tag hot">角色定型</span><span class="tag">访谈</span><span class="tag">转型</span></div>
+              <div class="meta"><span>播放 96 万</span><span class="score">8.9 分</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="社区" data-title="结局该不该给动机">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/shequ-jieju/400/300" width="400" height="300" loading="lazy" alt="社区讨论帖“结局该不该给足动机”配图">
+              <span class="badge">社区 · 讨论</span>
+            </div>
+            <div class="body">
+              <h3>结局该不该给足动机</h3>
+              <p class="desc">一条长帖把近三年六部悬疑剧的结局处理列成对照，讨论“留白”和“没说清”的边界到底在哪里。</p>
+              <div class="tag-row"><span class="tag hot">争议焦点</span><span class="tag">悬疑剧</span><span class="tag">留白</span></div>
+              <div class="meta"><span>回复 1.8 千</span><span class="score">热议</span></div>
+            </div>
+          </article>
+
+        </div>
+        <p class="empty" id="emptyState">没有找到匹配的条目，换个关键词试试，或清空搜索后浏览全部分类。</p>
+      </section>
+
+      <!-- 3. 最新更新 -->
+      <section class="section" id="latest" aria-labelledby="latestTitle">
+        <div class="section-head">
+          <h2 id="latestTitle">最新更新与热播动态</h2>
+          <a class="more" href="#rank">看热瓜榜单 →</a>
+        </div>
+        <p class="section-sub">12 月 3 日 00:00—18:00 的条目变化，含上线、解封与规则调整。</p>
+        <div class="update-list">
+          <div class="update-item"><span class="update-time">18:06</span><div><h4>《雾港来信》大结局上线</h4><p>结局集已放出，灯塔对峙片段在 40 分钟内被剪成多版短视频，讨论量仍在上涨。</p></div></div>
+          <div class="update-item"><span class="update-time">17:22</span><div><h4>《夜谈会》第 6 期预约破 6 万</h4><p>节目组放出 90 秒片段，两位嘉宾的即兴情景演绎先一步在社区传播。</p></div></div>
+          <div class="update-item"><span class="update-time">16:40</span><div><h4>《舞台之外》二公歌单正式公布</h4><p>八首竞演曲目与分组方式同步释出，选曲难度差异成为讨论重点。</p></div></div>
+          <div class="update-item"><span class="update-time">15:18</span><div><h4>《长街雪》首支预告播放破 300 万</h4><p>预告评论区集中在配音口型与服化道，书粉开始对照原著章节。</p></div></div>
+          <div class="update-item"><span class="update-time">14:02</span><div><h4>社区“结局动机”长帖被置顶</h4><p>该帖用六部悬疑剧做对照，已被多个条目卡片引用为延伸阅读。</p></div></div>
+          <div class="update-item"><span class="update-time">12:35</span><div><h4>《长街雪》雪夜外景路透解封</h4><p>此前因剧照版权争议下架的现场图重新开放浏览，新增角色引发猜测。</p></div></div>
+          <div class="update-item"><span class="update-time">11:10</span><div><h4>《归途列车》纪录片定档 12 月 12 日</h4><p>四集短纪录片聚焦铁路小站，首支物料以真实录音为主，没有旁白。</p></div></div>
+          <div class="update-item"><span class="update-time">10:24</span><div><h4>《雾港来信》第 8 集弹幕破 9 万</h4><p>走廊一镜到底片段被单独截出，成为本周高能单集讨论焦点。</p></div></div>
+          <div class="update-item"><span class="update-time">09:15</span><div><h4>演员访谈正片放出</h4><p>“被角色困住”访谈完整版上线，转型与定型话题引发同行转发。</p></div></div>
+          <div class="update-item"><span class="update-time">08:30</span><div><h4>今日热瓜榜单刷新</h4><p>《雾港来信》大结局升至第一，《夜谈会》第 6 期紧随其后。</p></div></div>
+        </div>
+      </section>
+
+      <!-- 4. 分类入口（筛选） -->
+      <section class="section" id="category" aria-labelledby="catTitle">
+        <div class="section-head">
+          <h2 id="catTitle">按类型找瓜</h2>
+        </div>
+        <p class="section-sub">点击分类可筛选上方“今日精选热瓜”的卡片，再次点击取消筛选。</p>
+        <div class="cat-grid" id="catGrid" role="group" aria-label="内容分类筛选">
+          <button class="cat-btn" type="button" data-filter="all" aria-pressed="true">全部<small>12 条今日条目</small></button>
+          <button class="cat-btn" type="button" data-filter="影视" aria-pressed="false">影视剧<small>悬疑 · 古装</small></button>
+          <button class="cat-btn" type="button" data-filter="综艺" aria-pressed="false">综艺<small>慢综 · 竞演</small></button>
+          <button class="cat-btn" type="button" data-filter="路透" aria-pressed="false">剧组路透<small>外景 · 现场图</small></button>
+          <button class="cat-btn" type="button" data-filter="明星" aria-pressed="false">明星访谈<small>转型 · 定型</small></button>
+          <button class="cat-btn" type="button" data-filter="社区" aria-pressed="false">社区讨论<small>争议 · 长帖</small></button>
+        </div>
+        <p class="filter-status" id="filterStatus">当前显示 <b>全部</b> 条目，共 <b>8</b> 张卡片。</p>
+      </section>
+
+      <!-- 5. 深度解析 -->
+      <section class="section" id="deep" aria-labelledby="deepTitle">
+        <div class="section-head">
+          <h2 id="deepTitle">深度解析：这几种瓜到底怎么吃</h2>
+        </div>
+        <article class="article">
+          <h3>悬疑剧结局：留白与没说清只差一层铺垫</h3>
+          <p>《雾港来信》大结局的争议，本质是“留白”与“仓促”之间的边界问题。留白成立的前提是观众能从前文找到至少两处可回看的暗示；如果关键动机只在结局用一句台词交代，观感就会滑向没说清。判断时可以留意三个位置：真凶首次出场时是否给了反常反应、关键道具是否在中段被提过一次、配角证词是否前后一致。</p>
+
+          <h3>慢综艺与竞演综艺：两种完全不同的看点</h3>
+          <p>《夜谈会》这类慢综，看点是嘉宾在低强度场景下的真实反应，一集里能留下两三个可回味的对话片段就算合格；《舞台之外》这类竞演综艺，看点则是选曲、分组与舞台完成度之间的落差。两者不能用一个标准衡量：慢综怕尬聊，竞演怕选曲失衡。</p>
+          <ul>
+            <li>慢综判断：有没有一段对话值得单独回看，而不是靠剪辑制造冲突。</li>
+            <li>竞演判断：选曲难度与选手能力是否匹配，改编是否有记忆点。</li>
+            <li>共同判断：节目之外的路透与花絮，是否补充了正片没讲清的部分。</li>
+          </ul>
+
+          <h3>古装剧预告：先看质感，再看配音</h3>
+          <p>《长街雪》首支预告给出的信息量其实不小。服化道和实景雪夜是加分项，但预告里最容易被忽略的是配音与口型的贴合度——这往往决定了正片观感的下限。看预告时可以按顺序判断：场景是否实拍、人物关系是否交代清楚、台词是否听得清、最后才是演员阵容。</p>
+          <div class="callout">一个实用判断：把预告静音看一遍，再看有声版。静音时画面是否仍有信息量，往往比台词更能说明制作完成度。</div>
+
+          <h3>路透与访谈：两种“非正片”内容的取舍</h3>
+          <p>路透内容的价值在于提前确认角色与场景，但版权与真实性都需要打问号；访谈内容的价值在于演员本人的表达，判断标准是“有没有具体例子”。一段访谈如果只谈感受不给经历，基本可以跳过。今天这两类内容里，《长街雪》外景路透和“被角色困住”访谈，分别对应了两种不同的可信度层级。</p>
+        </article>
+      </section>
+
+      <!-- 6. 体验指南 / 消费路径 -->
+      <section class="section" id="guide" aria-labelledby="guideTitle">
+        <div class="section-head">
+          <h2 id="guideTitle">吃瓜路径：先看什么，再决定追不追</h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <h4>先扫条目卡片，锁定 2—3 条候选</h4>
+            <p>不要一上来就追正片。先看卡片上的类型标签与 40—80 字看点，把“有点兴趣”的条目缩到两三条，当天的时间就够用了。</p>
+          </div>
+          <div class="step">
+            <h4>用更新流确认进度</h4>
+            <p>在最新更新里看这条内容今天有没有新变化——是上线、解封，还是只是讨论升温。只有讨论、没有新内容的条目，可以晚点再看。</p>
+          </div>
+          <div class="step">
+            <h4>按类型判断投入成本</h4>
+            <p>单集悬疑剧适合一次看一集；慢综艺适合碎片时间；竞演综艺建议先看歌单和分组再决定追不追；路透只当补充，不当判断依据。</p>
+          </div>
+          <div class="step">
+            <h4>读深度解析，补齐判断维度</h4>
+            <p>当两条内容看起来差不多时，用深度解析里的维度去比较：结局有没有铺垫、选曲是否匹配、预告是否给出真实信息量。</p>
+          </div>
+          <div class="step">
+            <h4>最后再进社区看分歧</h4>
+            <p>社区评论适合在你已经形成初步判断之后再看，重点找和你观点不同的那条，往往比一致的声音更有信息量。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="section" id="faq" aria-labelledby="faqTitle">
+        <div class="section-head">
+          <h2 id="faqTitle">常见问答</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>悬疑剧一般多久更新一集？</summary>
+            <div class="ans">常见做法是每周更新 2—3 集，大结局前会单独放出一集加长版。《雾港来信》属于每周更三集的排播，大结局比常规集多出约 12 分钟，片尾有彩蛋。</div>
+          </details>
+          <details>
+            <summary>慢综艺和竞演综艺，先看哪一类比较好？</summary>
+            <div class="ans">想放松先看慢综，想看舞台和对抗先看竞演。两类节奏差别很大：慢综依赖嘉宾状态，竞演依赖选曲与分组，不建议混着连看，容易觉得哪边都不够投入。</div>
+          </details>
+          <details>
+            <summary>第一次接触这类内容，从哪个条目开始看比较好？</summary>
+            <div class="ans">建议从单集或单期入手，而不是从长剧第一集开始。《雾港来信》第 8 集、《夜谈会》第 6 期都是相对独立的切入点，看完再决定要不要补前文。</div>
+          </details>
+          <details>
+            <summary>《长街雪》和《雾港来信》有什么区别？</summary>
+            <div class="ans">前者是古装、以预告和路透为主，目前还没有正片；后者是当代悬疑、已经播到大结局。前者看服化道与改编，后者看叙事与结局处理，判断标准完全不同。</div>
+          </details>
+          <details>
+            <summary>剧组路透值得当真吗？</summary>
+            <div class="ans">可以看，但要分层判断：场景和人物造型的可信度相对高，剧情走向和角色关系的推测可信度低。遇到与正片冲突的路透，以正片为准。</div>
+          </details>
+          <details>
+            <summary>悬疑剧结局的评判标准通常是什么？</summary>
+            <div class="ans">一般看三点：动机是否有前文铺垫、关键线索是否可回看、配角行为是否自洽。三点都成立时，留白会被认为是有意为之；缺两点以上，容易被评价为仓促收尾。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8. 用户评论 -->
+      <section class="section" id="comments" aria-labelledby="commentsTitle">
+        <div class="section-head">
+          <h2 id="commentsTitle">社区评论</h2>
+        </div>
+        <div class="comment-grid">
+          <div class="comment"><div class="who"><span class="avatar" style="background:#d9315b">瓜</span><div class="nick">瓜田不纳履<small>12-03 18:31</small></div></div><p>灯塔那场对峙我重看了两遍，节奏是真的稳，但动机那段确实赶。</p><span class="on">评论于《雾港来信》大结局</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#ff8a3d">夜</span><div class="nick">夜班观察员<small>12-03 18:02</small></div></div><p>第 8 集走廊一镜到底比大结局更让我记得住，那个调度不是随便拍的。</p><span class="on">评论于《雾港来信》第 8 集</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#7a5cff">慢</span><div class="nick">慢综观众甲<small>12-03 17:40</small></div></div><p>夜谈会这期片段先出是聪明的，那段即兴演绎我看了三遍，正片反而没那么急。</p><span class="on">评论于《夜谈会》第 6 期</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#2aa87a">选</span><div class="nick">选曲研究所<small>12-03 16:55</small></div></div><p>二公歌单里那两首老歌改编难度明显更高，分组如果按抽签来，结果会很随机。</p><span class="on">评论于《舞台之外》二公歌单</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#c94f9c">古</span><div class="nick">古装滤镜<small>12-03 16:20</small></div></div><p>长街雪预告的雪景是实拍，这点值得夸；但配音确实出戏，希望正片能修。</p><span class="on">评论于《长街雪》首支预告</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#3d8bd9">书</span><div class="nick">原著党小周<small>12-03 15:48</small></div></div><p>路透里那个新角色如果是原著支线，那改编幅度比我想的大，先观望。</p><span class="on">评论于《长街雪》外景路透</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#d9315b">追</span><div class="nick">追剧不追人<small>12-03 15:12</small></div></div><p>大结局我给 8 分，扣分全在动机，加分全在美术和灯塔调度。</p><span class="on">评论于《雾港来信》大结局</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#ff8a3d">聊</span><div class="nick">聊点具体的<small>12-03 14:30</small></div></div><p>那篇“结局该不该给足动机”的长帖列了六部剧，对照看确实清楚很多。</p><span class="on">评论于社区讨论帖</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#7a5cff">访</span><div class="nick">访谈收藏夹<small>12-03 13:58</small></div></div><p>“被角色困住”这段访谈里举的例子很具体，比一般宣传期采访有内容。</p><span class="on">评论于演员访谈</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#2aa87a">中</span><div class="nick">中立吃瓜<small>12-03 13:20</small></div></div><p>说实话大结局没那么差，可能是前面几集把期待拉太高了，观感有落差。</p><span class="on">评论于《雾港来信》大结局</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#c94f9c">歌</span><div class="nick">歌单先看党<small>12-03 12:44</small></div></div><p>竞演综艺先看歌单是对的，选曲一出基本能猜个大概，省时间。</p><span class="on">评论于《舞台之外》二公歌单</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#3d8bd9">路</span><div class="nick">路透谨慎派<small>12-03 11:50</small></div></div><p>路透看看造型就行，剧情推测十次有八次不准，别太当真。</p><span class="on">评论于《长街雪》外景路透</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#d9315b">补</span><div class="nick">补剧小分队<small>12-03 10:36</small></div></div><p>被第 8 集安利进来，现在从头补，前四集节奏慢但线索埋得挺细。</p><span class="on">评论于《雾港来信》第 8 集</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#ff8a3d">纪</span><div class="nick">纪录片常驻<small>12-03 09:48</small></div></div><p>《归途列车》定档的消息比很多剧的物料更吸引我，没有旁白这点很期待。</p><span class="on">评论于相关资讯</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#7a5cff">缓</span><div class="nick">缓更也追<small>12-03 09:05</small></div></div><p>夜谈会更新慢但每期都能聊起来，比一周更三期的节目更有讨论空间。</p><span class="on">评论于《夜谈会》第 6 期</span></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#2aa87a">配</span><div class="nick">配音敏感者<small>12-03 08:40</small></div></div><p>长街雪预告里口型问题挺明显，如果是后期没做完可以理解，正片还这样就难说了。</p><span class="on">评论于《长街雪》首支预告</span></div>
+        </div>
+      </section>
+
+      <!-- 9. 相关资讯 -->
+      <section class="section" id="news" aria-labelledby="newsTitle">
+        <div class="section-head">
+          <h2 id="newsTitle">相关资讯</h2>
+        </div>
+        <div class="news-list">
+          <article class="news">
+            <img src="https://picsum.photos/seed/guitu-lieche01/600/400" width="600" height="400" loading="lazy" alt="纪录片《归途列车》定档物料画面">
+            <div>
+              <div class="date">2026-12-03</div>
+              <h4>纪录片《归途列车》定档 12 月 12 日</h4>
+              <p>四集短纪录片聚焦铁路小站，以真实录音为主、不设旁白，首支物料同步放出。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/wugang-jieju02/600/400" width="600" height="400" loading="lazy" alt="《雾港来信》大结局讨论数据图">
+            <div>
+              <div class="date">2026-12-03</div>
+              <h4>《雾港来信》大结局讨论量破 40 万</h4>
+              <p>结局集上线后讨论量快速上涨，灯塔对峙片段成为二次创作主要素材。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/yetanhui-live03/600/400" width="600" height="400" loading="lazy" alt="《夜谈会》第6期直播预约页面">
+            <div>
+              <div class="date">2026-12-03</div>
+              <h4>《夜谈会》第 6 期预约人数破 6 万</h4>
+              <p>节目组提前放出 90 秒片段，嘉宾即兴情景演绎在社区先行传播。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/wutai-gequ04/600/400" width="600" height="400" loading="lazy" alt="《舞台之外》二公竞演歌单示意">
+            <div>
+              <div class="date">2026-12-02</div>
+              <h4>《舞台之外》二公歌单公布，两首老歌重新编曲</h4>
+              <p>八首竞演曲目与分组方式同步释出，选曲难度差异引发赛制公平讨论。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/changjie-lutu05/600/400" width="600" height="400" loading="lazy" alt="《长街雪》雪夜外景路透画面">
+            <div>
+              <div class="date">2026-12-02</div>
+              <h4>《长街雪》雪夜外景路透重新开放浏览</h4>
+              <p>此前因剧照版权争议下架的一组现场图恢复浏览，画面中出现未公开角色。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/shequ-guize06/600/400" width="600" height="400" loading="lazy" alt="社区讨论区规则调整公告示意">
+            <div>
+              <div class="date">2026-12-01</div>
+              <h4>社区讨论区调整剧透标注规则</h4>
+              <p>涉及结局与反转的帖子需在标题标注剧透范围，未标注的帖子将被折叠处理。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10. 相关推荐 -->
+      <section class="section" id="reco" aria-labelledby="recoTitle">
+        <div class="section-head">
+          <h2 id="recoTitle">相关推荐：延伸方向</h2>
+        </div>
+        <div class="reco-grid">
+          <a class="reco" href="#deep">悬疑剧结局对照表<span class="arrow">→</span></a>
+          <a class="reco" href="#deep">慢综艺名场面合集<span class="arrow">→</span></a>
+          <a class="reco" href="#latest">竞演综艺选曲分析<span class="arrow">→</span></a>
+          <a class="reco" href="#faq">古装剧改编判断法<span class="arrow">→</span></a>
+          <a class="reco" href="#comments">演员访谈精选<span class="arrow">→</span></a>
+          <a class="reco" href="#news">纪录片定档速览<span class="arrow">→</span></a>
+          <a class="reco" href="#rank">本周热瓜榜单<span class="arrow">→</span></a>
+          <a class="reco" href="#guide">吃瓜时间分配建议<span class="arrow">→</span></a>
+        </div>
+      </section>
+
+      <!-- 11. 补充板块：热瓜榜单 -->
+      <section class="section" id="rank" aria-labelledby="rankTitle">
+        <div class="section-head">
+          <h2 id="rankTitle">本周热瓜榜单</h2>
+        </div>
+        <div class="rank">
+          <div class="rank-item"><span class="rank-no">1</span><div class="rk-name">《雾港来信》大结局<small>悬疑剧 · 结局讨论</small></div><span class="heat">40.6 万</span></div>
+          <div class="rank-item"><span class="rank-no">2</span><div class="rk-name">《夜谈会》第 6 期<small>慢综艺 · 即兴演绎</small></div><span class="heat">6.2 万</span></div>
+          <div class="rank-item"><span class="rank-no">3</span><div class="rk-name">《舞台之外》二公歌单<small>竞演综艺 · 选曲</small></div><span class="heat">18.3 万</span></div>
+          <div class="rank-item"><span class="rank-no">4</span><div class="rk-name">《长街雪》首支预告<small>古装剧 · 服化道</small></div><span class="heat">328 万播放</span></div>
+          <div class="rank-item"><span class="rank-no">5</span><div class="rk-name">《雾港来信》第 8 集<small>单集 · 一镜到底</small></div><span class="heat">9.4 万弹幕</span></div>
+          <div class="rank-item"><span class="rank-no">6</span><div class="rk-name">演员访谈：被角色困住<small>访谈 · 转型</small></div><span class="heat">96 万播放</span></div>
+          <div class="rank-item"><span class="rank-no">7</span><div class="rk-name">《长街雪》雪夜外景路透<small>路透 · 现场图</small></div><span class="heat">2.1 万转发</span></div>
+          <div class="rank-item"><span class="rank-no">8</span><div class="rk-name">结局该不该给足动机<small>社区 · 长帖</small></div><span class="heat">1.8 千回复</span></div>
+        </div>
+      </section>
+
+    </div><!-- /col-main -->
+
+    <!-- 右栏：辅助 -->
+    <aside class="col-right" aria-label="辅助信息">
+      <div class="panel panel-pad">
+        <p class="panel-title">今日热榜</p>
+        <ul class="hot-list">
+          <li><a href="#picks"><span class="idx">1</span><span>雾港来信大结局<span class="sub">动机铺垫争议</span></span></a></li>
+          <li><a href="#picks"><span class="idx">2</span><span>夜谈会第 6 期<span class="sub">今晚 20:00 上线</span></span></a></li>
+          <li><a href="#picks"><span class="idx">3</span><span>舞台之外二公歌单<span class="sub">选曲难度差异</span></span></a></li>
+          <li><a href="#picks"><span class="idx">4</span><span>长街雪首支预告<span class="sub">配音口型讨论</span></span></a></li>
+          <li><a href="#picks"><span class="idx">5</span><span>雾港来信第 8 集<span class="sub">一镜到底走廊戏</span></span></a></li>
+        </ul>
+      </div>
+
+      <div class="panel panel-pad">
+        <p class="panel-title">更新节奏</p>
+        <p class="mini-note"><b>《雾港来信》</b>已完结，大结局加长 12 分钟。<br><b>《夜谈会》</b>每周四 20:00 更新一期。<br><b>《舞台之外》</b>每周六公布竞演结果。<br><b>《长街雪》</b>预告已出，正片待定档。</p>
+      </div>
+
+      <div class="panel panel-pad">
+        <p class="panel-title">怎么判断可信度</p>
+        <p class="mini-note"><b>高：</b>官方物料、正片内容、节目组公告。<br><b>中：</b>剧组路透、演员访谈片段。<br><b>低：</b>无出处的剧情推测、匿名爆料。</p>
+      </div>
+    </aside>
+
+  </div><!-- /layout -->
+</main>
+
+<!-- ========== 页尾 ========== -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-inner">
+      <div>
+        <div class="f-brand">
+          <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true">
+            <rect x="2" y="2" width="44" height="44" rx="13" fill="#d9315b"/>
+            <path d="M24 11c8 0 14 5 14 13S32 37 24 37 10 32 10 24s6-13 14-13z" fill="#fff" opacity=".92"/>
+            <circle cx="19" cy="21" r="2.1" fill="#a91f45"/><circle cx="29" cy="21" r="2.1" fill="#a91f45"/><circle cx="24" cy="27.5" r="2.1" fill="#a91f45"/>
+          </svg>
+          <span>51每日吃瓜必吃大瓜</span>
+        </div>
+        <p>专注娱乐爆料、影视综艺热榜与社区讨论的每日吃瓜站。用具体条目、看点摘要与讨论热度，帮你判断今天该追哪一口瓜。</p>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#picks">今日精选热瓜</a></li>
+          <li><a href="#latest">最新更新与热播</a></li>
+          <li><a href="#category">类型分类</a></li>
+          <li><a href="#deep">深度解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区与帮助</h4>
+        <ul>
+          <li><a href="#comments">社区评论</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#guide">吃瓜路径</a></li>
+          <li><a href="#news">相关资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>数据说明</h4>
+        <ul>
+          <li><a href="#rank">热瓜榜单</a></li>
+          <li><a href="#overview">领域速览</a></li>
+          <li><a href="#reco">延伸推荐</a></li>
+        </ul>
+        <p style="margin-top:12px">热度、评分与讨论量为站内示例数据，用于呈现条目相对关注度，不代表官方统计口径。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51每日吃瓜必吃大瓜 · 内容聚合与社区讨论示例站</span>
+      <span>页面内容为示例条目，名称与数据仅作展示用途</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 分类筛选 ---------- */
+  var catGrid = document.getElementById('catGrid');
+  var pickGrid = document.getElementById('pickGrid');
+  var filterStatus = document.getElementById('filterStatus');
+  var emptyState = document.getElementById('emptyState');
+  var cards = Array.prototype.slice.call(pickGrid.querySelectorAll('.card'));
+
+  function applyFilter(filter, label){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (filter === 'all') || (card.getAttribute('data-cat') === filter);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+    filterStatus.innerHTML = '当前显示 <b>' + label + '</b> 条目，共 <b>' + visible + '</b> 张卡片。';
+    Array.prototype.forEach.call(catGrid.querySelectorAll('.cat-btn'), function(btn){
+      var active = btn.getAttribute('data-filter') === filter;
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+  }
+
+  catGrid.addEventListener('click', function(e){
+    var btn = e.target.closest('.cat-btn');
+    if(!btn) return;
+    var filter = btn.getAttribute('data-filter');
+    var label = btn.textContent.split('全')[0].trim() || btn.textContent.trim();
+    label = btn.childNodes[0].textContent.trim();
+    applyFilter(filter, label);
+    // 搜索框清空，避免筛选与搜索冲突
+    document.getElementById('searchInput').value = '';
+    document.getElementById('searchStatus').textContent = '';
+  });
+
+  /* ---------- 本地搜索 ---------- */
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('searchInput');
+  var status = document.getElementById('searchStatus');
+
+  function runSearch(){
+    var q = input.value.trim().toLowerCase();
+    if(!q){
+      applyFilter('all','全部');
+      status.textContent = '';
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.getAttribute('data-title') || '') + ' ' + card.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+    status.textContent = visible > 0 ? ('找到 ' + visible + ' 条') : '无匹配结果';
+    filterStatus.innerHTML = '搜索“<b>' + input.value.trim() + '</b>”的结果：<b>' + visible + '</b> 张卡片。';
+    Array.prototype.forEach.call(catGrid.querySelectorAll('.cat-btn'), function(btn){
+      btn.setAttribute('aria-pressed', btn.getAttribute('data-filter') === 'all' ? 'true' : 'false');
+    });
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    runSearch();
+  });
+
+  input.addEventListener('input', function(){
+    if(input.value.trim() === ''){
+      applyFilter('all','全部');
+      status.textContent = '';
+    }
+  });
+
+  /* 初始化状态 */
+  applyFilter('all','全部');
+})();
+</script>
+</body>
+                                                                                        </html>
